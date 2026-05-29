@@ -1,0 +1,18 @@
+*index.html contains the navigation bar contains the home , login and the Registration for home contains the welcome to home page   if we click on the login page then we get the login user name, password, conform password, email, after login it contains the registration page for the student management system the above mention all the three files are stored int he different separate files like index.html,login.html,registration.html without adding any styles to it just provide the static webpage of the student management system using html 
+the dashbpard.html contains the add-student  view student and the logout as the navigation 
+and just display the  welcome to dashboard of the student management system 
+
+*the four fields below for the  add-student.html
+Name
+id
+CGPA
+branch 
+*create an indext.html page contains the information same  but add the styles in such away that  the navigation bar contains the home login and  the registration and while the cursor placed in it will change the color to  blue and the navigation bar color is black home login etc are in while then where comes to the second one login page it will look like the professional manner  and the registration page also add the styles  and it must contain the footer and where come to the login page if we enter the login page and the registration after enter the details in revert to the login page 
+Then, after the private page contains the dashboard, add the styles in a professional manner. As for the add-students.html, professionally add the styles and make the  web HTML page that includes the styles professionally, and create a webpage for all the information included above by considering the folder below 
+
+*After successful registration, it again reverts to the login page 
+* For the edit section  in the view-student.html, the edit option should navigate to another page and ask to enter the id which u want to edit 
+*Same as the edit option, the delete provides the option to delete the   data of the student 
+* For the logout page, it also navigates to another page, and there we can find the option to "click back to login again."
+* the above login page contain the registration link in the bottom of the page it must and should contain
+*

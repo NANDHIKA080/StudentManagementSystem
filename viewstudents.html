@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students — Student MS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="addstudents.html">Add Students</a>
+        <a href="viewstudents.html">View Students</a>
+        <a href="logout.html">Logout</a>
+    </nav>
+
+    <div class="page-header">
+        <div>
+            <p class="page-tag">Records</p>
+            <h1 id="reg">All Students</h1>
+        </div>
+        <a href="addstudents.html" class="add-btn">+ Add Student</a>
+    </div>
+
+    <div class="table-section">
+        <div class="table-wrap">
+            <table border="0" cellpadding="0">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>ID</th>
+                        <th>CGPA</th>
+                        <th>Branch</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Arjun Sharma</td>
+                        <td><span class="badge badge-blue">22CS1001</span></td>
+                        <td>8.9</td>
+                        <td>Computer Science</td>
+                        <td><a href="editstudents.html">Edit</a>&nbsp;&nbsp;<a href="deletestudents.html">Delete</a></td>
+                    </tr>
+                    <tr>
+                        <td>Priya Reddy</td>
+                        <td><span class="badge badge-blue">22EC1045</span></td>
+                        <td>9.1</td>
+                        <td>Electronics &amp; Comm.</td>
+                        <td><a href="editstudents.html">Edit</a>&nbsp;&nbsp;<a href="deletestudents.html">Delete</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rahul Nair</td>
+                        <td><span class="badge badge-blue">22ME2017</span></td>
+                        <td>7.8</td>
+                        <td>Mechanical Engg.</td>
+                        <td><a href="editstudents.html">Edit</a>&nbsp;&nbsp;<a href="deletestudents.html">Delete</a></td>
+                    </tr>
+                    <tr>
+                        <td>Sneha Kulkarni</td>
+                        <td><span class="badge badge-blue">22CS1033</span></td>
+                        <td>8.4</td>
+                        <td>Computer Science</td>
+                        <td><a href="editstudents.html">Edit</a>&nbsp;&nbsp;<a href="deletestudents.html">Delete</a></td>
+                    </tr>
+                    <tr>
+                        <td>Vikram Iyer</td>
+                        <td><span class="badge badge-blue">22CE1008</span></td>
+                        <td>7.5</td>
+                        <td>Civil Engineering</td>
+                        <td><a href="editstudents.html">Edit</a>&nbsp;&nbsp;<a href="deletestudents.html">Delete</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

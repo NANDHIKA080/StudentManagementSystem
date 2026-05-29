@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Student MS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="addstudents.html">Add Students</a>
+        <a href="viewstudents.html">View Students</a>
+        <a href="logout.html">Logout</a>
+    </nav>
+
+    <div class="dash-header">
+        <p class="dash-tag">Control Panel</p>
+        <h1 id="reg">Dashboard</h1>
+    </div>
+
+    <div class="stats-row">
+        <div class="stat-card">
+            <div class="num">128</div>
+            <div class="lbl">Total Students</div>
+        </div>
+        <div class="stat-card">
+            <div class="num" style="color:#10b981">3.6</div>
+            <div class="lbl">Avg. CGPA</div>
+        </div>
+        <div class="stat-card">
+            <div class="num" style="color:#7c3aed">6</div>
+            <div class="lbl">Branches</div>
+        </div>
+    </div>
+
+    <p class="section-title">Quick Actions</p>
+    <ul id="dashboard-links">
+        <li><a href="addstudents.html"><span><span class="dash-icon">➕</span>Add New Student</span></a></li>
+        <li><a href="viewstudents.html"><span><span class="dash-icon">📋</span>View All Students</span></a></li>
+    </ul>
+</body>
+</html>
