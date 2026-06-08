@@ -15,4 +15,22 @@ Then, after the private page contains the dashboard, add the styles in a profess
 *Same as the edit option, the delete provides the option to delete the   data of the student 
 * For the logout page, it also navigates to another page, and there we can find the option to "click back to login again."
 * the above login page contain the registration link in the bottom of the page it must and should contain
-*
+
+
+// Student Management System.......
+
+Student Management System 
+ the following information  must contain the following  website  of the student management system that 
+1) index page consists of the  navigation bar contains the  home , login ,registration
+2)display some message of the main heading of the student management system and the some information about it 
+3) the home page consists of the footer also 
+4)after clicking the get started or the login  
+5) it opens the login page  it consist of the username and the passwords 
+6) before login the student management system it need to be the registration consists of the  user name , email, password , conforma password 
+7)after registration go for the login 
+8) here we need to store the password in the local storage soo that we can login easy  means write a code  in such away that it includes the javascript of the local storage 
+9)after login it goes to the dashboard here we can able to see the  navigation bar consists of the dashboard, add students , view students 
+click on the add students we can add the information of the students after adding the information 
+10) the view student consists of the table it add the informationa after entering the data of the add students  in the view students we can able to see the edit and the delete option  the edit is used to edit the data and the  delete after clicking it automatically delete the data 
+ the above mention is the complete information about the website  
+just modify the content according to the above information and provide the fiels again  in the same formate 
